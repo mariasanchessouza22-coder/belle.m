@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.player {
+    background: #1DB954;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+.artist-info img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.artist-info h1 {
+    margin: 10px 0;
+}
+
+.playlist {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.track {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    background: #1AA34A;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.track button {
+    background: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.audio-player {
+    margin-top: 20px;
+}

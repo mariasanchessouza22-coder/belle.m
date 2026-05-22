@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Spotify - Luan Santana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player">
+        <div class="artist-info">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Luan_Santana_2016.jpg" alt="Luan Santana">
+            <h1>Luan Santana</h1>
+        </div>
+
+        <div class="playlist">
+            <div class="track" data-song="https://www.youtube.com/watch?v=2-Q3JjL0BzU">
+                <span>1. Morena</span>
+                <button class="play-btn">▶️</button>
+            </div>
+            <div class="track" data-song="https://www.youtube.com/watch?v=H3lK08_e8qI">
+                <span>2. Te Esperando</span>
+                <button class="play-btn">▶️</button>
+            </div>
+            <div class="track" data-song="https://www.youtube.com/watch?v=w7I7X5vS9Sc">
+                <span>3. Meteoro</span>
+                <button class="play-btn">▶️</button>
+            </div>
+        </div>
+
+        <div class="audio-player">
+            <audio id="audio" controls></audio>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
